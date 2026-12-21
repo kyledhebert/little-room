@@ -1,5 +1,5 @@
 ---
-title: "Weekly Retro #43"
+title: "Weekly Retro #44"
 pubDate: 2026-12-14
 published: true
 description: "Apparently, making curd counts as therapy"
